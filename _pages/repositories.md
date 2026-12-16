@@ -2,30 +2,59 @@
 layout: page
 permalink: /repositories/
 title: repositories
-lang: en
-locale: en
-translation_key: repositories
-description: Pinned repositories and pull requests merged into other people's open-source projects.
+description: Pinned open-source systems and upstream bug fixes merged into EDA, AI/IR, and scientific computing libraries.
 nav: true
 nav_order: 4
 ---
 
-{% include site_i18n/repo_styles.liquid %}
+{% if site.data.repositories.github_users %}
 
-## Pinned on GitHub
+## GitHub Profile
 
-<div class="row row-cols-1 row-cols-md-2">
-  {% for repo in site.data.repositories.github_repos %}
-    {% include site_i18n/repo_pin.liquid repository=repo %}
+<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
+  {% for user in site.data.repositories.github_users %}
+    {% include repository/repo_user.liquid username=user %}
   {% endfor %}
 </div>
 
-## Open-source contributions
+---
 
-{% include site_i18n/contributions.liquid %}
+{% endif %}
 
-## Everything else
+{% if site.data.repositories.github_repos %}
 
-All {{ site.data.repository_catalog.public_count }} public repositories, including forks and self-study course work, are listed in the
-[repository catalog]({{ site.data.translation_routes['repository-catalog']['en'] | relative_url }}) and on
-[GitHub](https://github.com/appleweiping?tab=repositories).
+## Pinned Repositories
+
+<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
+  {% for repo in site.data.repositories.github_repos %}
+    {% include repository/repo.liquid repository=repo %}
+  {% endfor %}
+</div>
+
+---
+
+{% endif %}
+
+## Upstream Open-Source Contributions
+
+Selected bug fixes and engineering patches merged into external open-source libraries:
+
+{% for group in site.data.contributions.groups %}
+<h3 class="h5 mt-4">{{ group.area }}</h3>
+<ul>
+  {% for project in group.projects %}
+    <li>
+      <a href="https://github.com/{{ project.repo }}" target="_blank" rel="noopener noreferrer"><strong>{{ project.name }}</strong></a>
+      <span class="text-muted">({{ project.about }})</span>
+      <ul>
+        {% for pr in project.prs %}
+          <li>
+            <a href="https://github.com/{{ project.repo }}/pull/{{ pr.number }}" target="_blank" rel="noopener noreferrer">#{{ pr.number }}</a>:
+            {{ pr.title }}
+          </li>
+        {% endfor %}
+      </ul>
+    </li>
+  {% endfor %}
+</ul>
+{% endfor %}

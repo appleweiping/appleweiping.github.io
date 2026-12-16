@@ -9,7 +9,7 @@ last_name: Yan
 contact_note: >
   For research or collaboration, email <a href="mailto:yan00944@umn.edu">yan00944@umn.edu</a>.
 description: >- # the ">-" symbol folds lines and removes the trailing newline
-  Weiping Yan (闫维平) is an incoming undergraduate and researcher interested in artificial intelligence, natural language processing, microelectronics, and electronic design automation.
+  Weiping Yan is a Computer Science and Electrical Engineering undergraduate at the University of Minnesota, Twin Cities, working on AI agents, analog/AMS EDA, generative recommendation, and scientific machine learning.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
@@ -304,12 +304,6 @@ jekyll-minifier:
   # changing the rendered output.
   exclude:
     - "robots.txt"
-    - "projects/index.html"
-    - "zh/projects/index.html"
-    - "ja/projects/index.html"
-    - "repositories/catalog/index.html"
-    - "zh/repositories/catalog/index.html"
-    - "ja/repositories/catalog/index.html"
 
 # -----------------------------------------------------------------------------
 # Terser

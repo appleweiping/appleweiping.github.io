@@ -29,7 +29,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install --yes poppler-utils
 
-      - name: Render all localized CVs
+      - name: Render CV PDF
         shell: bash
         run: |
           rm -f assets/rendercv/rendercv_output/*
@@ -38,19 +38,7 @@ jobs:
             --design assets/rendercv/design.yaml \
             --locale-catalog assets/rendercv/locale.yaml \
             --quiet
-          rendercv render _data/cv_zh_cn.yml \
-            --settings assets/rendercv/settings_zh_cn.yaml \
-            --design assets/rendercv/design_zh_cn.yaml \
-            --locale-catalog assets/rendercv/locale_zh_cn.yaml \
-            --quiet
-          rendercv render _data/cv_ja.yml \
-            --settings assets/rendercv/settings_ja.yaml \
-            --design assets/rendercv/design_ja.yaml \
-            --locale-catalog assets/rendercv/locale_ja.yaml \
-            --quiet
           install -D -m 0644 assets/rendercv/rendercv_output/Weiping_Yan_CV_en.pdf assets/pdf/Weiping_Yan_CV_en.pdf
-          install -D -m 0644 assets/rendercv/rendercv_output/Weiping_Yan_CV_zh-CN.pdf assets/pdf/Weiping_Yan_CV_zh-CN.pdf
-          install -D -m 0644 assets/rendercv/rendercv_output/Weiping_Yan_CV_ja.pdf assets/pdf/Weiping_Yan_CV_ja.pdf
           install -D -m 0644 assets/rendercv/rendercv_output/Weiping_Yan_CV_en.pdf assets/pdf/Weiping_Yan_CV.pdf
           python bin/validate_cv_pdfs.py
           rm -f assets/rendercv/rendercv_output/*.typ
@@ -58,11 +46,8 @@ jobs:
       - name: Upload RenderCV output
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
-          name: Weiping-Yan-CVs
+          name: Weiping-Yan-CV
           path: |
-            assets/rendercv/rendercv_output
             assets/pdf/Weiping_Yan_CV_en.pdf
-            assets/pdf/Weiping_Yan_CV_zh-CN.pdf
-            assets/pdf/Weiping_Yan_CV_ja.pdf
             assets/pdf/Weiping_Yan_CV.pdf
           if-no-files-found: error

@@ -1,7 +1,21 @@
+"Analog EDA":
+  color: "#7a0019"
+
+"Astrophysics":
+  color: "#1e3a8a"
+
+"Vision":
+  color: "#0f766e"
+
+"Remote Sensing":
+  color: "#2f6b3c"
+
+"RecSys":
+  color: "#9a3412"
+
+"AI Systems":
+  color: "#4338ca"
+
 "TNS":
   url: https://tns.ewapub.com/
   color: "#4f6f52"
-
-"Submitted":
-  url: https://openreview.net/forum?id=UV2UJ4VHf7
-  color: "#7a5a00"

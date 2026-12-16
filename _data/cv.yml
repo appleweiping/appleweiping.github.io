@@ -19,36 +19,41 @@ cv:
     Education:
       - institution: University of Minnesota, Twin Cities
         location: Minneapolis, MN
-        area: Electrical Engineering and Computer Science, College of Science and Engineering
-        start_date: 2026-09
-        end_date: present
+        area: B.S. in Computer Science and Electrical Engineering (Double Major), College of Science and Engineering
+        date: "2024 – 2028 (Expected)"
 
-      - institution: Delft University of Technology and Eindhoven University of Technology
-        location: Delft & Eindhoven, NL
-        area: Concurrent study in Computer Science & Engineering, Electrical Engineering, Applied Physics
-        start_date: 2024-09
-        end_date: 2026-08
-        highlights:
-          - >-
-            **Honors:** [TU/e Honors Academy](https://educationguide.tue.nl/programs/honors-academy) Honors Bachelor Program;
-            [TU Delft Honours Programme Bachelor (HPB)](https://www.tudelft.nl/en/student/eemcs-student-portal/education/honours-programme)
-            (2025–2026)
-
-      - institution: Hangzhou Normal University Affiliated High School · Shanghai Foreign Language School
-        location: Hangzhou & Shanghai
-        area: High school, science and engineering
+      - institution: Hangzhou Normal University Affiliated High School
+        location: Hangzhou, China
+        area: High School Diploma
         start_date: 2021-09
-        end_date: 2024-08
+        end_date: 2024-06
 
     Experience:
-      - company: Eastern Institute of Technology, Ningbo
-        position: Research Intern, LLM for Electronic Design Automation (EDA)
-        location: Ningbo, China
-        start_date: 2026-07
-        end_date: 2026-09
+      - company: Department of Electrical and Computer Engineering, University of Minnesota
+        position: Undergraduate Researcher (Advised by Prof. Sachin S. Sapatnekar & Subhadip Ghosh)
+        location: Minneapolis, MN
+        start_date: 2026-09
+        end_date: present
         highlights:
-          - Designed and built an independent **LLM-for-EDA** project on circuit understanding and AI-assisted design, from problem formulation and data preparation to LLM-based processing and output evaluation.
-          - Curated, annotated, cleaned, and quality-checked **circuit-design data** for the group's LLM-for-EDA research, and prepared structured datasets for model development and evaluation.
+          - Built **VERIAS**, a verifier-guided SPICE-to-`xschem` analog schematic compiler with LVS verification, closed-loop `ngspice 42` simulation, and Cadence Virtuoso SKILL export across 40 multi-stage topologies.
+          - Developed simulation-verified analog/AMS sizing and topology-discovery pipelines (**PRISM**, **SPECTRA**, **STRATA**) combining netlist symmetry-orbit extraction, BSIM4 `gm/Id` lookup tables, and 45-corner SKY130 PVT and Pelgrom mismatch verification.
+
+      - company: School of Physics and Astronomy, University of Minnesota
+        position: Undergraduate Researcher, Time-Domain Astrophysics Group (Prof. Michael W. Coughlin Lab)
+        location: Minneapolis, MN
+        start_date: 2026-09
+        end_date: present
+        highlights:
+          - Developed **GAMUT** (with Argyro Sasli) for finite-sample class-conditional conformal light-curve forecast bands under latent type uncertainty on ZTF Bright Transient Survey (**FLARE**) and PLAsTiCC streams; merged tied-statistic FAR calibration fixes into `applecider-ml/flare`.
+          - Built **LUSTRE**, reprogramming compact open-weight LLMs (0.5B–7B) via irregular multi-band photometric tokenization and physics validation for early transient classification and out-of-taxonomy anomaly triage across 10,550 ZTF alerts.
+
+      - company: AI for Transportation Lab, University of Minnesota
+        position: Undergraduate Researcher (Advised by Prof. Seongjin Choi)
+        location: Minneapolis, MN
+        start_date: 2026-09
+        end_date: present
+        highlights:
+          - Built **CRAFT**, an end-to-end vision-language framework for sub-second collision-onset localization, roadway contact-point grounding, and factorized crash-taxonomy reasoning across 4,807 surveillance clips on ACCIDENT and HWID12, extending freeway-camera monitoring in `HighwayVLM`.
 
       - company: Minnesota NLP Group, University of Minnesota
         position: NLP Research Intern
@@ -56,98 +61,121 @@ cv:
         start_date: 2026-07
         end_date: 2026-09
         highlights:
-          - Built a pipeline for detecting **computer-use agents** from privacy-preserving browser traces, combining controlled agent runs, reproduction of published detectors, and a tested consent-first **Chrome extension** recorder.
-          - Wrote the **Python CLI** that validates traces, extracts 23 behavioral features, and runs leave-one-task-out evaluation; **5 PRs** merged into the lab repository.
+          - Built a consent-first Chrome MV3 interaction recorder and Python evaluation CLI (5 PRs merged into `minnesotanlp/cu-detector`) for auditing computer-use agents from browser traces, extending the benchmark line into **CADENCE** across 32,655 human and agent episodes.
 
-      - company: Veylora Labs
-        position: Co-Founder
-        location: Minneapolis, MN
-        start_date: 2026-05
-        end_date: present
-        highlights:
-          - Building executive-intelligence systems that find patterns across an organization's reports and data and turn them into clear, actionable signals for decision makers.
-
-      - company: The Chinese University of Hong Kong
+      - company: The Chinese University of Hong Kong, Shenzhen
         position: Research Assistant
         location: Shenzhen, China
         start_date: 2026-03
         end_date: 2026-08
         highlights:
-          - Researched **uncertainty-aware LLMs for generative recommendation**; built **Qwen3-8B/LoRA** pipelines for confidence calibration, candidate reranking, and selective recommendation on multi-domain Amazon benchmarks.
+          - Built generative LLM recommendation pipelines (Qwen3/LoRA) on multi-domain Amazon benchmarks, developing forecast-matched popularity refresh (**PEAR**), temporal-graph-guided decoding (**TGLRec**), and constraint-aware state distillation (**CASDRec**).
 
       - company: Eindhoven University of Technology
         position: Teaching Assistant, Calculus and Logic & Set Theory
-        location: Eindhoven, NL
+        location: Eindhoven, Netherlands
         start_date: 2025-09
         end_date: 2025-11
         highlights:
-          - Led **tutorial sessions** on limits, derivatives, integrals, formal reasoning, and set operations, and gave structured feedback on students' mathematical reasoning.
+          - Led weekly problem-solving tutorials on single-variable calculus, propositional and predicate logic, and set theory, and graded formal proof assignments.
 
-      - company: Zhangjiang Laboratory
-        position: Research Assistant
-        location: Shanghai, China
-        start_date: 2025-07
-        end_date: 2025-09
-        highlights:
-          - "Studied and documented the IC design flow and **EDA toolchain**, from schematic design and pre-layout simulation to **DRC/LVS** sign-off and an MPW tape-out workflow overview."
-
-      - company: Self-directed study with MIT OpenCourseWare and other open courses
-        position: Independent Developer, Computer Science Projects
-        location: Remote
-        start_date: 2024-05
-        end_date: present
-        highlights:
-          - "Implemented **Raft** and sharded key-value services in Go, **xv6** kernel extensions (copy-on-write, mmap), a **TCP/IP** stack in C++, **BusTub** database components (hashing, operators, MVCC), and the **Needle** autodiff and tensor framework (non-credit)."
-
-      - company: Remote project supervised by Prof. Soummya Kar (Carnegie Mellon University) and Assoc. Prof. Qiang Gao (Southeast University)
+      - company: Remote Research Project (Prof. Soummya Kar, Carnegie Mellon University & Assoc. Prof. Qiang Gao, Southeast University)
         position: Student Researcher
-        location: Beijing, China
+        location: Remote
         start_date: 2023-09
         end_date: 2024-02
         highlights:
-          - Built a **Python** analysis and visualization pipeline on PM2.5 exposure and respiratory-disease incidence using synthetic data; published in *Theoretical and Natural Science*.
+          - Built a Python statistical analysis and visualization pipeline studying synthetic PM2.5 exposure and respiratory-disease incidence; published in *Theoretical and Natural Science*.
 
     Publications:
-      - title: "TempoRAC: Identity-Indexed Local Tempo Routing for Multi-Person Repetitive Action Counting"
+      - title: "VERIAS: Verifier-Guided Editor-Native Realization for Isomorphic Analog Schematics"
         authors:
-          - '**Weiping Yan**\*'
-          - 'Jiayu Zhu\*'
-          - 'Xu Yan\*'
-        journal: Submitted to ICASSP 2027, under review (equal contribution)
-        date: 2026-09
+          - "**Weiping Yan**"
+          - 'Subhadip Ghosh\*'
+          - 'Sachin S. Sapatnekar\*'
+        date: 2026
+        summary: '**Weiping Yan**, Subhadip Ghosh\*, Sachin S. Sapatnekar\*.'
+
+      - title: "PRISM: Physics-Reflected Invariant Subspace and Martingale-Certified Optimization for PVT-Robust Analog Sizing"
+        authors:
+          - "**Weiping Yan**"
+        date: 2026
+        summary: "**Weiping Yan**."
+
+      - title: "SPECTRA: Symbolic Program Execution and Corner-Targeted Robust Analog Optimization"
+        authors:
+          - "**Weiping Yan**"
+        date: 2026
+        url: https://github.com/appleweiping/SPECTRA
+        summary: "**Weiping Yan**. [github.com/appleweiping/SPECTRA](https://github.com/appleweiping/SPECTRA)"
+
+      - title: "STRATA: Physics-Manifold Circuit Identification and Bi-Lipschitz Trade-Off Labeling for Unsupervised AMS Corpora"
+        authors:
+          - "**Weiping Yan**"
+        date: 2026
+        summary: "**Weiping Yan**."
+
+      - title: "LUSTRE: Light-Curve Uncertainty-Stratified Token Reprogramming and Evidence Alignment for Grounded Scientific Language Models"
+        authors:
+          - "**Weiping Yan**"
+        date: 2026
+        url: https://github.com/appleweiping/LUSTRE
+        summary: "**Weiping Yan**. [github.com/appleweiping/LUSTRE](https://github.com/appleweiping/LUSTRE)"
+
+      - title: "GAMUT: Class-Conditional Conformal Forecast Bands Under Latent Type Uncertainty"
+        authors:
+          - "**Weiping Yan**"
+          - "Argyro Sasli"
+        date: 2026
+        url: https://github.com/appleweiping/GAMUT
+        summary: "**Weiping Yan**, Argyro Sasli. [github.com/appleweiping/GAMUT](https://github.com/appleweiping/GAMUT)"
+
+      - title: "CRAFT: Contact-State, Road-User, and Factorized-Taxonomy Reasoning for Traffic Incident Grounding"
+        authors:
+          - "**Weiping Yan**"
+        date: 2026
+        summary: "**Weiping Yan**."
+
+      - title: "TempoRAC: Lightweight Multi-Rate Token Pyramids for Tempo-Invariant Video Repetition Counting"
+        authors:
+          - "**Weiping Yan**"
+        date: 2026
         url: https://github.com/appleweiping/TempoRAC
-        summary: '**Weiping Yan**\*, Jiayu Zhu\*, Xu Yan\*. Submitted to ICASSP 2027, under review (equal contribution).'
+        summary: "**Weiping Yan**. [github.com/appleweiping/TempoRAC](https://github.com/appleweiping/TempoRAC)"
+
+      - title: "ALTER: Aligned Language-Model Temporal Reasoner for Generation-Free Bi-Temporal Dense Visual Comparison"
+        authors:
+          - "**Weiping Yan**"
+        date: 2026
+        summary: "**Weiping Yan**."
+
+      - title: "PEAR: Popularity Estimation and Adaptive Refresh for Uncertainty-Aware LLM Recommendation"
+        authors:
+          - "**Weiping Yan**"
+        date: 2026
+        summary: "**Weiping Yan**."
+
+      - title: "TGLRec: Temporal-Graph-Guided Decoding for Large Language Model Recommendation"
+        authors:
+          - "**Weiping Yan**"
+        date: 2026
+        summary: "**Weiping Yan**."
+
+      - title: "CASDRec: Constraint-Aware State and Decomposed Frozen Semantics for LLM-Based Recommendation"
+        authors:
+          - "**Weiping Yan**"
+        date: 2026
+        summary: "**Weiping Yan**."
 
       - title: "VCH-SegFormer for Street-View Vegetation Mapping and Assessing the Associations Between Urban Vegetation and PM2.5"
         authors:
-          - Xiaoyan Fei
+          - "Xiaoyan Fei"
           - "**Weiping Yan**"
-          - Qi Zhu
-          - Xu Yan
-          - Zherong Wu
-        journal: Submitted to IEEE Transactions on Geoscience and Remote Sensing, under review
-        date: 2026-10
-        summary: "Xiaoyan Fei, **Weiping Yan**, Qi Zhu, Xu Yan, Zherong Wu. Submitted to IEEE Transactions on Geoscience and Remote Sensing, under review."
-
-      - title: "RACER-T: Temporal Density Modeling for Pose-Based Repetitive Action Counting"
-        authors:
-          - Shuoran Wang
-          - "**Weiping Yan**"
-          - Xiang Wang
-        journal: Submitted to Signal, Image and Video Processing, under review; In Review preprint on Research Square
-        date: 2026-10
-        summary: "Shuoran Wang, **Weiping Yan**, Xiang Wang. Submitted to Signal, Image and Video Processing, under review; In Review preprint on Research Square."
-
-      - title: "OAM-GA: Reliability-Guided Motion Completion for Occlusion-RobustGaussian Avatars"
-        authors:
-          - Xiang Wang
-          - Xu Yan
-          - Letian Pei
-          - "**Weiping Yan**"
-        journal: Submitted to DAI 2026, under review
+          - "Qi Zhu"
+          - "Xu Yan"
+          - "Zherong Wu"
         date: 2026
-        url: https://openreview.net/forum?id=UV2UJ4VHf7
-        summary: "Xiang Wang, Xu Yan, Letian Pei, **Weiping Yan**. Submitted to DAI 2026, under review."
+        summary: "Xiaoyan Fei, **Weiping Yan**, Qi Zhu, Xu Yan, Zherong Wu."
 
       - title: "Effect of PM2.5 air pollution on the incidence of respiratory diseases: A Python-based data analysis"
         authors:
@@ -155,43 +183,78 @@ cv:
         journal: Theoretical and Natural Science 8(1), 70–75
         date: 2023-11
         doi: 10.54254/2753-8818/8/20240361
-        summary: "**Weiping Yan**. Theoretical and Natural Science 8(1), 70–75. [doi:10.54254/2753-8818/8/20240361](https://doi.org/10.54254/2753-8818/8/20240361)"
+        summary: "**Weiping Yan**. *Theoretical and Natural Science* 8(1), 70–75. [doi:10.54254/2753-8818/8/20240361](https://doi.org/10.54254/2753-8818/8/20240361)"
+
+    Selected Systems & Projects:
+      - name: "[Aletheia](https://github.com/appleweiping/Aletheia)"
+        summary: "Provenance-Bound Epistemic Knowledge Compiler & Context Engine (Python, MCP)"
+        date: 2026
+        highlights:
+          - Zero-dependency Tarjan-SCC Merkle DAG knowledge compiler with contradiction verification, submodular context budgeting, and Stdio MCP server (116+ GitHub stars).
+
+      - name: "[Euporia](https://github.com/appleweiping/Euporia)"
+        summary: "Supply-Chain Verified, Receipt-Gated Agent Capability Runtime (Python, MCP)"
+        date: 2026
+        highlights:
+          - Zero-dependency capability runtime with Merkle lockfiles, static trust gates, contrastive BM25F margin routing, and cryptographic approval receipts (78+ GitHub stars).
+
+      - name: "[Oneiros](https://github.com/appleweiping/Oneiros)"
+        summary: "Autonomous Research Harness & Forensic Assurance Studio (Python, MCP)"
+        date: 2026
+        highlights:
+          - Closed-loop research execution harness integrating 5-layer forensic verification (ARGUS), stateless two-family integrity review (THEMIS), and 14 portable agent skills (119+ GitHub stars).
+
+      - name: "[EURYNOME](https://github.com/appleweiping/EURYNOME)"
+        summary: "Execution-Grounded Multi-Branch Editing Harness for Coding Agents (TypeScript)"
+        date: 2026
+        highlights:
+          - Uncertainty-regulated multi-branch code-editing runtime grounded in live test execution to suppress benchmark overfitting in autonomous repair (131+ GitHub stars).
+
+      - name: "[MOIRAI](https://github.com/appleweiping/MOIRAI)"
+        summary: "Obligation-Guided Multi-Agent Narrative Rollout Engine (Python)"
+        date: 2026
+        highlights:
+          - Multi-agent long-form generation architecture enforcing causal narrative obligations, asymmetric character knowledge invariants, and state consistency checks (131+ GitHub stars).
+
+      - name: "[CADENCE](https://github.com/appleweiping/CADENCE)"
+        summary: "Calibrated Evaluation & Trace Auditing Toolkit for Computer-Use Agents (Python)"
+        date: 2026
+        highlights:
+          - Browser-agent evaluation framework pairing a Chrome MV3 interaction recorder with deconfounded behavioral feature analysis across 32,655 episodes.
 
     Open-Source Contributions:
       - bullet: >-
-          **20 pull requests merged into 12 projects maintained by others** (Aug–Oct 2026).
-          *Chip design:* OpenRAM, CharLib, HighTide, COmPOSER, ALIGN.
-          *Power systems:* Power Grid Model, power-grid-model-io.
-          *Search and recommendation:* PISA, Pyserini, LensKit.
-          *Speech and NLP:* M*, clulab processors.
+          **EDA & VLSI** (*VLSIDA/OpenRAM*, *stineje/CharLib*, *VLSIDA/HighTide*): Fixed cross-validation target selection and library `max_transition` bounds in OpenRAM SRAM timing models, SKY130 LitePCI clock-period parsing in HighTide, and configurable capacitance/C2Q characterization criteria in CharLib.
+      - bullet: >-
+          **AI, RL & Information Retrieval** (*allenai/IFBench*, *thu-ml/tianshou*, *lenskit/lkpy*, *castorini/pyserini*, *pisa-engine/pisa*): Patched `ShmemVectorEnv` dict-observation overwrites in Tianshou, line-start bullet evaluation in IFBench, item-rank preservation and timestamp parsing in LensKit, BRIGHT timestamps in Pyserini, and WAND routing enums in PISA.
+      - bullet: >-
+          **Astrophysics & Power Systems** (*applecider-ml/flare*, *PowerGridModel/power-grid-model*): Fixed tied-statistic false-alarm-rate threshold exports in FLARE and disconnected-sensor output validation in Power Grid Model.
 
     Honors and Awards:
       - bullet: >-
           **Kaggle Bronze Medal**, [Santa 2025 Christmas Tree Packing Challenge](https://www.kaggle.com/certification/competitions/weipingyan/santa-2025):
-          186th of 3,357 teams (Jan 2026)
-      - bullet: "**National First Prize**, Science and Innovation Cup Mathematical Modeling Competition, knowledge track (Dec 2025)"
-      - bullet: "**First Prize**, National College Student Mathematics Ability Challenge (Dec 2025)"
-      - bullet: "**First Prize**, CTSS College Student Innovation and Entrepreneurship Competition (Jul 2025)"
+          186th of 3,357 teams (Jan 2026) · [Rust SIMD / C++ Solver](https://github.com/appleweiping/kaggle-santa-2025-packing-lab)
+      - bullet: >-
+          **Honors Programs**, [TU/e Honors Academy](https://educationguide.tue.nl/programs/honors-academy) &
+          [TU Delft Honours Programme](https://www.tudelft.nl/en/student/eemcs-student-portal/education/honours-programme) (2025–2026)
+      - bullet: >-
+          **MAA AMC 12 Certificate of Distinction** (Global Top 5%) & **AIME Qualifier** (Score: 9/15) (2023–2024)
 
     Certifications:
       - bullet: >-
-          **[Deep Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/I7V2KZDNTW5I)**, DeepLearning.AI (Oct 2026): five courses, from Neural Networks and Deep Learning to Convolutional Neural Networks and Sequence Models
+          **[Deep Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/I7V2KZDNTW5I)**, DeepLearning.AI (Oct 2026): five-course sequence covering neural networks, optimization, CNNs, and sequence models
       - bullet: >-
-          **Machine Learning Specialization courses**, Stanford Online and DeepLearning.AI (Sep–Oct 2026):
-          [Supervised Machine Learning: Regression and Classification](https://www.coursera.org/account/accomplishments/verify/OCLIYMX7LMFP) ·
+          **Machine Learning Specialization**, Stanford Online and DeepLearning.AI (Sep–Oct 2026):
+          [Supervised Machine Learning](https://www.coursera.org/account/accomplishments/verify/OCLIYMX7LMFP) ·
           [Advanced Learning Algorithms](https://www.coursera.org/account/accomplishments/verify/YNU1OCT06EB8) ·
           [Unsupervised Learning, Recommenders, Reinforcement Learning](https://www.coursera.org/account/accomplishments/verify/7LKD329AG51Y)
 
     Technical Skills:
       - label: Languages
-        details: Python, C, C++, Java, Rust, TypeScript/JavaScript, MATLAB, Verilog
-      - label: Tools
-        details: Git, NumPy, pandas, Matplotlib, PyTorch, ngspice, LTspice, Origin, Linux
-      - label: Interests
-        details: >-
-          [Artificial intelligence](https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:artificial_intelligence),
-          [natural language processing](https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:natural_language_processing),
-          [microelectronics](https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:microelectronics),
-          [electronic design automation](https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:electronic_design_automation)
+        details: Python, C, C++, Rust, TypeScript/JavaScript, Go, Java, SystemVerilog/Verilog, MATLAB
+      - label: EDA & Hardware
+        details: ngspice, xschem, SkyWater SKY130 PDK, Cadence Virtuoso / SKILL, LTspice, SPICE LVS/ERC, ROS 2, PYNQ-Z2
+      - label: ML & Systems
+        details: PyTorch, LoRA/QLoRA, CUDA, OpenMP, SIMD (ISPC), MCP (Model Context Protocol), Linux, Git, Docker, FastAPI
       - label: Spoken
         details: Mandarin Chinese (native), English (C1)

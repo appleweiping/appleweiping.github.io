@@ -53,14 +53,7 @@ jobs:
       - name: Install JavaScript dependencies
         run: npm ci
 
-      - name: Synchronize and validate the public repository catalog
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        run: |
-          ruby bin/sync_repository_catalog.rb
-          ruby bin/validate_repository_catalog.rb
-
-      - name: Render the English, Chinese, and Japanese CVs
+      - name: Render and validate CV PDF
         shell: bash
         run: |
           rm -f assets/rendercv/rendercv_output/*
@@ -69,35 +62,17 @@ jobs:
             --design assets/rendercv/design.yaml \
             --locale-catalog assets/rendercv/locale.yaml \
             --quiet
-          rendercv render _data/cv_zh_cn.yml \
-            --settings assets/rendercv/settings_zh_cn.yaml \
-            --design assets/rendercv/design_zh_cn.yaml \
-            --locale-catalog assets/rendercv/locale_zh_cn.yaml \
-            --quiet
-          rendercv render _data/cv_ja.yml \
-            --settings assets/rendercv/settings_ja.yaml \
-            --design assets/rendercv/design_ja.yaml \
-            --locale-catalog assets/rendercv/locale_ja.yaml \
-            --quiet
-
           install -D -m 0644 assets/rendercv/rendercv_output/Weiping_Yan_CV_en.pdf assets/pdf/Weiping_Yan_CV_en.pdf
-          install -D -m 0644 assets/rendercv/rendercv_output/Weiping_Yan_CV_zh-CN.pdf assets/pdf/Weiping_Yan_CV_zh-CN.pdf
-          install -D -m 0644 assets/rendercv/rendercv_output/Weiping_Yan_CV_ja.pdf assets/pdf/Weiping_Yan_CV_ja.pdf
           install -D -m 0644 assets/rendercv/rendercv_output/Weiping_Yan_CV_en.pdf assets/pdf/Weiping_Yan_CV.pdf
           test -s assets/pdf/Weiping_Yan_CV_en.pdf
-          test -s assets/pdf/Weiping_Yan_CV_zh-CN.pdf
-          test -s assets/pdf/Weiping_Yan_CV_ja.pdf
           cmp --silent assets/pdf/Weiping_Yan_CV_en.pdf assets/pdf/Weiping_Yan_CV.pdf
           python bin/validate_cv_pdfs.py
           rm -f assets/rendercv/rendercv_output/*
 
       - name: Check formatting and starter contracts
         run: |
-          npm run lint:prettier
           npm run lint:style-contract
-          npm run test:translations
           npm run test:redirects
-          npm run test:catalog-policy
 
       - name: Audit the al-folio upgrade boundary
         run: |
@@ -116,9 +91,7 @@ jobs:
         run: npm run build:purge-css
 
       - name: Validate the published output
-        run: |
-          ruby bin/validate_repository_catalog.rb --offline
-          bundle exec ruby bin/validate_production_site.rb --destination _site
+        run: bundle exec ruby bin/validate_production_site.rb --destination _site
 
       - name: Configure GitHub Pages
         if: ${{ github.ref == 'refs/heads/main' && github.event_name != 'pull_request' }}

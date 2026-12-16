@@ -67,14 +67,8 @@ for (const forbiddenPath of ["_sass", "_scripts", "assets/tailwind", "tailwind.c
   }
 }
 
-const approvedGemOverrides = new Set([
-  "_includes/cv/render.liquid",
-  "_includes/footer.liquid",
-  "_includes/header.liquid",
-  "_includes/metadata.liquid",
-  "_layouts/default.liquid",
-]);
-const approvedSiteIncludePatterns = [/^_includes\/cv\/site_[^/]+\.liquid$/, /^_includes\/site_i18n\/[^/]+\.liquid$/];
+const approvedGemOverrides = new Set(["_includes/cv/render.liquid"]);
+const approvedSiteIncludePatterns = [/^_includes\/cv\/site_[^/]+\.liquid$/];
 
 const walkFiles = (directory) => {
   if (!exists(directory)) return [];

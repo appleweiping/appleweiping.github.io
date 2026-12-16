@@ -4,13 +4,10 @@ permalink: /cv/
 title: CV
 nav: true
 nav_order: 5
-locale: en
-lang: en
-translation_key: cv
-cv_pdf: /assets/pdf/Weiping_Yan_CV_en.pdf
+cv_pdf: /assets/pdf/Weiping_Yan_CV.pdf
 cv_format: rendercv
 cv_data: cv
-description: Education, research, teaching, publication, awards, and technical skills.
+description: Education, research experience, publications, systems, open-source contributions, awards, and technical skills.
 cv_labels:
   contact: Contact Information
   name: Name

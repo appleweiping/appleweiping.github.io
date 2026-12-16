@@ -5,10 +5,10 @@ design:
   theme: classic
   page:
     size: us-letter
-    top_margin: 0.4in
-    bottom_margin: 0.4in
-    left_margin: 0.5in
-    right_margin: 0.5in
+    top_margin: 0.35in
+    bottom_margin: 0.35in
+    left_margin: 0.48in
+    right_margin: 0.48in
     show_footer: false
     show_top_note: false
   colors:
@@ -19,7 +19,7 @@ design:
     section_titles: rgb(0,0,0)
     links: rgb(0,0,0)
   typography:
-    line_spacing: 0.38em
+    line_spacing: 0.34em
     alignment: left
     font_family: TeX Gyre Termes
     font_size:
@@ -55,11 +55,11 @@ design:
   section_titles:
     type: with_full_line
     line_thickness: 0.5pt
-    space_above: 0.28cm
-    space_below: 0.14cm
+    space_above: 0.22cm
+    space_below: 0.11cm
   sections:
-    space_between_regular_entries: 0.32em
-    space_between_text_based_entries: 0.12em
+    space_between_regular_entries: 0.21em
+    space_between_text_based_entries: 0.09em
     show_time_spans_in: []
   entries:
     date_and_location_width: 4.1cm
