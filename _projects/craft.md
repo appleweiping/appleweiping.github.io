@@ -2,8 +2,8 @@
 layout: page
 title: CRAFT
 description: Sub-second collision-onset localization, roadway contact grounding, and factorized crash-taxonomy reasoning in CCTV video.
-importance: 3
-category: Vision, Remote Sensing & Astrophysics
+importance: 4
+category: Vision, NeuroAI & Scientific ML
 permalink: /projects/craft/
 ---
 

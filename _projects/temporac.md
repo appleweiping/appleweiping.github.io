@@ -2,8 +2,8 @@
 layout: page
 title: TempoRAC
 description: Lightweight 3.88M multi-rate ST-MAE token pyramids with density equivariance for tempo-invariant video repetition counting.
-importance: 4
-category: Vision, Remote Sensing & Astrophysics
+importance: 5
+category: Vision, NeuroAI & Scientific ML
 permalink: /projects/temporac/
 ---
 

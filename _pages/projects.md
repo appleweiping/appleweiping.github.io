@@ -9,7 +9,7 @@ display_categories:
   - AI Agents & Verification
   - Analog & AMS EDA
   - Generative Recommendation
-  - Vision, Remote Sensing & Astrophysics
+  - Vision, NeuroAI & Scientific ML
 horizontal: false
 ---
 

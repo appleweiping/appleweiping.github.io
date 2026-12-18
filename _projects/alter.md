@@ -2,8 +2,8 @@
 layout: page
 title: ALTER
 description: Generation-free, order-symmetric, and time-reversal-equivariant bi-temporal dense change detection with multimodal LLMs.
-importance: 5
-category: Vision, Remote Sensing & Astrophysics
+importance: 6
+category: Vision, NeuroAI & Scientific ML
 permalink: /projects/alter/
 ---
 

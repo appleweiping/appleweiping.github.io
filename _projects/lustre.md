@@ -3,7 +3,7 @@ layout: page
 title: LUSTRE
 description: Irregular photometric token reprogramming and physics-validated conformal triage for open language models on ZTF/LSST alerts.
 importance: 1
-category: Vision, Remote Sensing & Astrophysics
+category: Vision, NeuroAI & Scientific ML
 permalink: /projects/lustre/
 ---
 

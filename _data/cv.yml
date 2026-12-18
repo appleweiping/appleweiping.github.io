@@ -130,6 +130,13 @@ cv:
         url: https://github.com/appleweiping/GAMUT
         summary: "**Weiping Yan**, Argyro Sasli. [github.com/appleweiping/GAMUT](https://github.com/appleweiping/GAMUT)"
 
+      - title: "FLIGHT: Fly-Connectome Inhibition-Gated Heterogeneous Timescale Networks"
+        authors:
+          - "**Weiping Yan**"
+        date: 2026
+        url: https://github.com/appleweiping/FLIGHT
+        summary: "**Weiping Yan**. [github.com/appleweiping/FLIGHT](https://github.com/appleweiping/FLIGHT)"
+
       - title: "CRAFT: Contact-State, Road-User, and Factorized-Taxonomy Reasoning for Traffic Incident Grounding"
         authors:
           - "**Weiping Yan**"

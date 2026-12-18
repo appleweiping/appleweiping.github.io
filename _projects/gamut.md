@@ -3,7 +3,7 @@ layout: page
 title: GAMUT
 description: Finite-sample class-conditional conformal light-curve forecast bands under latent astrophysical type uncertainty.
 importance: 2
-category: Vision, Remote Sensing & Astrophysics
+category: Vision, NeuroAI & Scientific ML
 permalink: /projects/gamut/
 ---
 
