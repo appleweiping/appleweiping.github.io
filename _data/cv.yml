@@ -21,6 +21,8 @@ cv:
         location: Minneapolis, MN
         area: B.S. in Computer Science and Electrical Engineering (Double Major), College of Science and Engineering
         date: "2024 – 2028 (Expected)"
+        highlights:
+          - "**GPA: 4.0/4.0**"
 
       - institution: Hangzhou Normal University Affiliated High School
         location: Hangzhou, China
@@ -233,7 +235,7 @@ cv:
       - bullet: >-
           **EDA & VLSI** (*VLSIDA/OpenRAM*, *stineje/CharLib*, *VLSIDA/HighTide*): Fixed cross-validation target selection and library `max_transition` bounds in OpenRAM SRAM timing models, SKY130 LitePCI clock-period parsing in HighTide, and configurable capacitance/C2Q characterization criteria in CharLib.
       - bullet: >-
-          **AI, RL & Information Retrieval** (*allenai/IFBench*, *thu-ml/tianshou*, *lenskit/lkpy*, *castorini/pyserini*, *pisa-engine/pisa*): Patched `ShmemVectorEnv` dict-observation overwrites in Tianshou, line-start bullet evaluation in IFBench, item-rank preservation and timestamp parsing in LensKit, BRIGHT timestamps in Pyserini, and WAND routing enums in PISA.
+          **LLM Serving, RL & Information Retrieval** (*mstar-project/mstar*, *allenai/IFBench*, *thu-ml/tianshou*, *lenskit/lkpy*, *castorini/pyserini*, *pisa-engine/pisa*): Fixed KV-cache admission request-ID logging in mstar, `ShmemVectorEnv` dict-observation overwrites in Tianshou, line-start bullet checks in IFBench, rank preservation in LensKit, BRIGHT timestamps in Pyserini, and zero-threshold benchmark validation in PISA.
       - bullet: >-
           **Astrophysics & Power Systems** (*applecider-ml/flare*, *PowerGridModel/power-grid-model*): Fixed tied-statistic false-alarm-rate threshold exports in FLARE and disconnected-sensor output validation in Power Grid Model.
 

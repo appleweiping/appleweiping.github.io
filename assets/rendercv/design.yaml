@@ -19,7 +19,7 @@ design:
     section_titles: rgb(0,0,0)
     links: rgb(0,0,0)
   typography:
-    line_spacing: 0.34em
+    line_spacing: 0.32em
     alignment: left
     font_family: TeX Gyre Termes
     font_size:
@@ -58,8 +58,8 @@ design:
     space_above: 0.22cm
     space_below: 0.11cm
   sections:
-    space_between_regular_entries: 0.21em
-    space_between_text_based_entries: 0.09em
+    space_between_regular_entries: 0.18em
+    space_between_text_based_entries: 0.08em
     show_time_spans_in: []
   entries:
     date_and_location_width: 4.1cm
