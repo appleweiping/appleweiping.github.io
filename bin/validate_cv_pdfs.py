@@ -29,7 +29,7 @@ EXPECTED_TEXT = [
     "+25.5%",
     "80.1%",
     "90.7%",
-    "Hangzhou Normal University Affiliated High School",
+    "The Affiliated High School to Hangzhou Normal University",
     "Sachin S. Sapatnekar",
     "Michael W. Coughlin",
     "Seongjin Choi",
