@@ -67,6 +67,7 @@ EXPECTED_PROJECT_SLUGS = %w[
 ].freeze
 
 FORBIDDEN_STRINGS = [
+  "The Chinese University of Hong Kong, Shenzhen",
   "Eastern Institute of Technology",
   "Zhangjiang",
   "Veylora",

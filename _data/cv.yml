@@ -65,9 +65,9 @@ cv:
         highlights:
           - Built a Chrome MV3 recorder and Python evaluation CLI (5 PRs merged into `minnesotanlp/cu-detector`), scaling trace auditing into **CADENCE** across 32,655 episodes for 97.9% unseen-agent AUROC and +17.0 Macro-F1 under 500 ms jitter.
 
-      - company: The Chinese University of Hong Kong, Shenzhen
+      - company: The Chinese University of Hong Kong
         position: Research Assistant
-        location: Shenzhen, China
+        location: Hong Kong
         start_date: 2026-03
         end_date: 2026-08
         highlights:

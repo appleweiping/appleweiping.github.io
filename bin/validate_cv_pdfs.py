@@ -34,7 +34,7 @@ EXPECTED_TEXT = [
     "Michael W. Coughlin",
     "Seongjin Choi",
     "Minnesota NLP Group",
-    "The Chinese University of Hong Kong, Shenzhen",
+    "The Chinese University of Hong Kong",
     "Eindhoven University of Technology",
     "Soummya Kar",
     "VERIAS:",
@@ -73,6 +73,8 @@ EXPECTED_TEXT = [
 
 FORBIDDEN_TEXT = [
     "Delft University of Technology",
+    "The Chinese University of Hong Kong, Shenzhen",
+    "Shenzhen, China",
     "Shanghai Foreign Language School",
     "Eastern Institute of Technology",
     "Zhangjiang",
