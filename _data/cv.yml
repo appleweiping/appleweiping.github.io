@@ -37,8 +37,8 @@ cv:
         start_date: 2026-09
         end_date: present
         highlights:
-          - Built **VERIAS**, a verifier-guided SPICE-to-`xschem` analog schematic compiler with LVS verification, closed-loop `ngspice 42` simulation, and Cadence Virtuoso SKILL export across 40 multi-stage topologies.
-          - Developed simulation-verified analog/AMS sizing and topology-discovery pipelines (**PRISM**, **SPECTRA**, **STRATA**) combining netlist symmetry-orbit extraction, BSIM4 `gm/Id` lookup tables, and 45-corner SKY130 PVT and Pelgrom mismatch verification.
+          - Built **VERIAS**, a verifier-guided SPICE-to-`xschem` schematic compiler with Cadence Virtuoso SKILL export, achieving 100% overlap-free LVS and `ngspice 42` simulation equivalence across 6,409 circuits at 1.61x fewer LLM calls.
+          - Developed simulation-verified SKY130/CMOS sizing and topology-recovery pipelines (**PRISM**, **SPECTRA**, **STRATA**), reaching 71.1% 45-corner PVT closure (+24.4 pp over 8 baselines), repairing netlist compilation from 59.0% to 100% across 4,084 circuits, and lifting blind 28nm topology Macro-F1 by 4.66x.
 
       - company: School of Physics and Astronomy, University of Minnesota
         position: Undergraduate Researcher, Time-Domain Astrophysics Group (Prof. Michael W. Coughlin Lab)
@@ -46,8 +46,8 @@ cv:
         start_date: 2026-09
         end_date: present
         highlights:
-          - Developed **GAMUT** (with Argyro Sasli) for finite-sample class-conditional conformal light-curve forecast bands under latent type uncertainty on ZTF Bright Transient Survey (**FLARE**) and PLAsTiCC streams; merged tied-statistic FAR calibration fixes into `applecider-ml/flare`.
-          - Built **LUSTRE**, reprogramming compact open-weight LLMs (0.5B–7B) via irregular multi-band photometric tokenization and physics validation for early transient classification and out-of-taxonomy anomaly triage across 10,550 ZTF alerts.
+          - Developed **GAMUT** (with Argyro Sasli) for class-conditional conformal light-curve forecasting on ZTF (**FLARE**) and LSST PLAsTiCC, restoring 100%/90% rare-class validity while cutting band widths by 26.5%/19.7% vs. valid baselines; merged tied-statistic FAR fixes into `applecider-ml/flare`.
+          - Built **LUSTRE**, reprogramming 0.5B–7B open LLMs via irregular multi-band photometric tokenization across 62,290 ZTF/PLAsTiCC alerts, lifting Macro-F1 by +22.3–43.7 pp (to 0.850 on ZTF-BTS) with 0.858 OOD AUROC at 1.7–13.5 ms/alert.
 
       - company: AI for Transportation Lab, University of Minnesota
         position: Undergraduate Researcher (Advised by Prof. Seongjin Choi)
@@ -55,7 +55,7 @@ cv:
         start_date: 2026-09
         end_date: present
         highlights:
-          - Built **CRAFT**, an end-to-end vision-language framework for sub-second collision-onset localization, roadway contact-point grounding, and factorized crash-taxonomy reasoning across 4,807 surveillance clips on ACCIDENT and HWID12, extending freeway-camera monitoring in `HighwayVLM`.
+          - Built **CRAFT** for sub-second collision-onset, contact, and crash-taxonomy grounding across 4,807 CCTV clips (`HighwayVLM`), beating 18 baselines by up to +28.8 pp with 69.8% zero-label cross-dataset transfer and 79.5% crash accuracy.
 
       - company: Minnesota NLP Group, University of Minnesota
         position: NLP Research Intern
@@ -63,7 +63,7 @@ cv:
         start_date: 2026-07
         end_date: 2026-09
         highlights:
-          - Built a consent-first Chrome MV3 interaction recorder and Python evaluation CLI (5 PRs merged into `minnesotanlp/cu-detector`) for auditing computer-use agents from browser traces, extending the benchmark line into **CADENCE** across 32,655 human and agent episodes.
+          - Built a Chrome MV3 recorder and Python evaluation CLI (5 PRs merged into `minnesotanlp/cu-detector`), scaling trace auditing into **CADENCE** across 32,655 episodes for 97.9% unseen-agent AUROC and +17.0 Macro-F1 under 500 ms jitter.
 
       - company: The Chinese University of Hong Kong, Shenzhen
         position: Research Assistant
@@ -71,7 +71,7 @@ cv:
         start_date: 2026-03
         end_date: 2026-08
         highlights:
-          - Built generative LLM recommendation pipelines (Qwen3/LoRA) on multi-domain Amazon benchmarks, developing forecast-matched popularity refresh (**PEAR**), temporal-graph-guided decoding (**TGLRec**), and constraint-aware state distillation (**CASDRec**).
+          - Built Qwen3/LoRA generative recommendation pipelines across Amazon benchmarks, lifting NDCG@10 by +25.5% geometric mean in **PEAR**, up to +18.8% (+21.3% Recall@10) in **TGLRec**, and +7.6%–39.1% at 25–44x faster training in **CASDRec**.
 
       - company: Eindhoven University of Technology
         position: Teaching Assistant, Calculus and Logic & Set Theory
@@ -79,7 +79,7 @@ cv:
         start_date: 2025-09
         end_date: 2025-11
         highlights:
-          - Led weekly problem-solving tutorials on single-variable calculus, propositional and predicate logic, and set theory, and graded formal proof assignments.
+          - Led weekly problem-solving tutorials across 2 undergraduate courses (single-variable calculus, propositional and predicate logic, and set theory) and graded formal proof assignments.
 
       - company: Remote Research Project (Prof. Soummya Kar, Carnegie Mellon University & Assoc. Prof. Qiang Gao, Southeast University)
         position: Student Researcher
@@ -199,37 +199,37 @@ cv:
         summary: "Provenance-Bound Epistemic Knowledge Compiler & Context Engine (Python, MCP)"
         date: 2026
         highlights:
-          - Zero-dependency Tarjan-SCC Merkle DAG knowledge compiler with contradiction verification, submodular context budgeting, and Stdio MCP server (116+ GitHub stars).
+          - Zero-dependency Tarjan-SCC Merkle DAG compiler shrinking index size by 80.1% (12.4x faster 482 ms incremental builds across 1,063 pages) and lifting retrieval coverage from 72.9% to 85.4% at 3.6x lower redundancy (116+ GitHub stars).
 
       - name: "[Euporia](https://github.com/appleweiping/Euporia)"
         summary: "Supply-Chain Verified, Receipt-Gated Agent Capability Runtime (Python, MCP)"
         date: 2026
         highlights:
-          - Zero-dependency capability runtime with Merkle lockfiles, static trust gates, contrastive BM25F margin routing, and cryptographic approval receipts (78+ GitHub stars).
+          - Zero-dependency capability runtime with Merkle lockfiles and contrastive BM25F routing, lifting bilingual Recall@1 from 74.1% to 100% and cutting per-turn prompt tokens by 90.6% (10.6x) with 100% hazard recall (78+ GitHub stars).
 
       - name: "[Oneiros](https://github.com/appleweiping/Oneiros)"
         summary: "Autonomous Research Harness & Forensic Assurance Studio (Python, MCP)"
         date: 2026
         highlights:
-          - Closed-loop research execution harness integrating 5-layer forensic verification (ARGUS), stateless two-family integrity review (THEMIS), and 14 portable agent skills (119+ GitHub stars).
+          - Closed-loop research harness pairing 5-layer forensic verification (ARGUS), stateless two-family review (THEMIS), and 14 skills, lifting pilot discovery quality by +53.6% and reaching 100% defect recall at 0% FPR on IntegrityTrap-60 (120+ GitHub stars).
 
       - name: "[EURYNOME](https://github.com/appleweiping/EURYNOME)"
         summary: "Execution-Grounded Multi-Branch Editing Harness for Coding Agents (TypeScript)"
         date: 2026
         highlights:
-          - Uncertainty-regulated multi-branch code-editing runtime grounded in live test execution to suppress benchmark overfitting in autonomous repair (131+ GitHub stars).
+          - Execution-grounded multi-branch repair runtime reaching 90.7% overall resolution (90.0% SWE-bench Verified) across 2,775 repo runs (+2.7–12.0 pp over SWE-agent/OpenCode-ReAct) while cutting weak-oracle overfitting to 9.3% (130+ GitHub stars).
 
       - name: "[MOIRAI](https://github.com/appleweiping/MOIRAI)"
         summary: "Obligation-Guided Multi-Agent Narrative Rollout Engine (Python)"
         date: 2026
         highlights:
-          - Multi-agent long-form generation architecture enforcing causal narrative obligations, asymmetric character knowledge invariants, and state consistency checks (131+ GitHub stars).
+          - Stateful multi-agent narrative compiler with bipartite character-belief matrices and causal obligation gates, eliminating perspective leakage from 6.3%–50.0% to 0.0% and cutting continuity drift by 14.6%–22.9% over 6 baselines (132+ GitHub stars).
 
       - name: "[CADENCE](https://github.com/appleweiping/CADENCE)"
         summary: "Calibrated Evaluation & Trace Auditing Toolkit for Computer-Use Agents (Python)"
         date: 2026
         highlights:
-          - Browser-agent evaluation framework pairing a Chrome MV3 interaction recorder with deconfounded behavioral feature analysis across 32,655 episodes.
+          - Privacy-preserving behavioral evaluator pairing neuromotor bridge kinematics with action hypergraphs across 32,655 episodes, reaching 97.9% balanced accuracy (1.5% human FPR) and +56.2% stealth-mimicry detection gain on DarkAgent.
 
     Open-Source Contributions:
       - bullet: >-

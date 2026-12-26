@@ -7,8 +7,8 @@ design:
     size: us-letter
     top_margin: 0.35in
     bottom_margin: 0.35in
-    left_margin: 0.48in
-    right_margin: 0.48in
+    left_margin: 0.44in
+    right_margin: 0.44in
     show_footer: false
     show_top_note: false
   colors:
@@ -58,8 +58,8 @@ design:
     space_above: 0.22cm
     space_below: 0.11cm
   sections:
-    space_between_regular_entries: 0.18em
-    space_between_text_based_entries: 0.08em
+    space_between_regular_entries: 0.21em
+    space_between_text_based_entries: 0.09em
     show_time_spans_in: []
   entries:
     date_and_location_width: 4.1cm
