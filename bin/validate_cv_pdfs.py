@@ -47,7 +47,7 @@ EXPECTED_TEXT = [
     "CRAFT:",
     "TempoRAC:",
     "ALTER:",
-    "PEAR:",
+    "TideRec:",
     "TGLRec:",
     "CASDRec:",
     "VCH-SegFormer",
@@ -87,6 +87,7 @@ FORBIDDEN_TEXT = [
     "link pending",
     "OAM-GA",
     "RACER-T",
+    "PEAR:",
     "ICASSP",
     "TGRS",
 ]

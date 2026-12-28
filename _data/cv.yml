@@ -71,7 +71,7 @@ cv:
         start_date: 2026-03
         end_date: 2026-08
         highlights:
-          - Built Qwen3/LoRA generative recommendation pipelines across Amazon benchmarks, lifting NDCG@10 by +25.5% geometric mean in **PEAR**, up to +18.8% (+21.3% Recall@10) in **TGLRec**, and +7.6%–39.1% at 25–44x faster training in **CASDRec**.
+          - Built Qwen3/LoRA generative recommendation pipelines across Amazon benchmarks, lifting NDCG@10 by +25.5% geometric mean in **TideRec**, up to +18.8% (+21.3% Recall@10) in **TGLRec**, and +7.6%–39.1% at 25–44x faster training in **CASDRec**.
 
       - company: Eindhoven University of Technology
         position: Teaching Assistant, Calculus and Logic & Set Theory
@@ -158,7 +158,7 @@ cv:
         date: 2026
         summary: "**Weiping Yan**."
 
-      - title: "PEAR: Popularity Estimation and Adaptive Refresh for Uncertainty-Aware LLM Recommendation"
+      - title: "TideRec: Breaking Stale Generative Confidence via Prompt-Gated Prefix-Trie Drift Factorization for Retraining-Free LLM Recommendation"
         authors:
           - "**Weiping Yan**"
         date: 2026
