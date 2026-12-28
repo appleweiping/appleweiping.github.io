@@ -56,7 +56,7 @@ EXPECTED_PROJECT_SLUGS = %w[
   prism
   spectra
   strata
-  pear
+  tiderec
   tglrec
   casdrec
   lustre
