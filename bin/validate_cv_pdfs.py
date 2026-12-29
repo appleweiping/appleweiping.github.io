@@ -102,6 +102,7 @@ EXPECTED_URIS = {
     "https://github.com/appleweiping",
     "https://www.linkedin.com/in/weiping-yan-b62567383",
     "https://scholar.google.com/citations?user=gK6JtzsAAAAJ",
+    "https://orcid.org/0009-0004-0112-0685",
     "https://github.com/appleweiping/SPECTRA",
     "https://github.com/appleweiping/LUSTRE",
     "https://github.com/appleweiping/GAMUT",

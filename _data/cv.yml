@@ -14,6 +14,9 @@ cv:
     - placeholder: Google Scholar
       url: https://scholar.google.com/citations?user=gK6JtzsAAAAJ
       fontawesome_icon: graduation-cap
+    - placeholder: ORCID
+      url: https://orcid.org/0009-0004-0112-0685
+      fontawesome_icon: orcid
 
   sections:
     Education:
