@@ -16,4 +16,5 @@ permalink: /projects/spectra/
 
 ### Links
 
+- **Paper (arXiv):** [arXiv:2612.50620](https://arxiv.org/abs/2612.50620)
 - **GitHub Repository:** [github.com/appleweiping/SPECTRA](https://github.com/appleweiping/SPECTRA)

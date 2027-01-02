@@ -110,15 +110,17 @@ cv:
       - title: "SPECTRA: Symbolic Program Execution and Corner-Targeted Robust Analog Optimization"
         authors:
           - "**Weiping Yan**"
+        journal: "[arXiv:2612.50620](https://arxiv.org/abs/2612.50620)"
         date: 2026
         url: https://github.com/appleweiping/SPECTRA
-        summary: "**Weiping Yan**. [github.com/appleweiping/SPECTRA](https://github.com/appleweiping/SPECTRA)"
+        summary: "**Weiping Yan**. [arXiv:2612.50620](https://arxiv.org/abs/2612.50620) · [github.com/appleweiping/SPECTRA](https://github.com/appleweiping/SPECTRA)"
 
-      - title: "STRATA: Physics-Manifold Circuit Identification and Bi-Lipschitz Trade-Off Labeling for Unsupervised AMS Corpora"
+      - title: "STRATA: Symmetry-Aware Physics-Manifold Discovery and Submodular Pareto Labeling on Unlabeled Circuit Graphs"
         authors:
           - "**Weiping Yan**"
+        journal: "[arXiv:2611.39313](https://arxiv.org/abs/2611.39313)"
         date: 2026
-        summary: "**Weiping Yan**."
+        summary: "**Weiping Yan**. [arXiv:2611.39313](https://arxiv.org/abs/2611.39313)"
 
       - title: "LUSTRE: Light-Curve Uncertainty-Stratified Token Reprogramming and Evidence Alignment for Grounded Scientific Language Models"
         authors:
